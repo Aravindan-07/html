@@ -1,0 +1,79 @@
+<center>
+<h1>
+u - unmodified
+A-added
+m-modified
+
+git hub commands
+
+- sync file from git hub to local
+    
+    git clone https://github.com/Aravindan-07/Chat-App.git
+
+-CD to change directory
+     cd test
+
+-git status
+     it will show untracked files
+
+-add file to staging area 
+     git add test2.txt
+
+-commit file from staging area to local git folder which is hidden
+     git commit -m "test2.txt file added"
+
+push the changes to GitHub
+     git push origin main
+         
+
+    here origin refers to(https://github.com/Aravindan-07/Chat-App.git) 
+    main referred to main branch in origin \
+Git pull will pull the updates from git hub 
+
+    git pull
+
+------------------------------------------------------------------------------------------------------
+create folders and files in local and push to a repo 
+------------------------------------------------------------------------------------------------------
+
+new locally created files do not have give hidden folder , first we need to create git folder 
+
+         git init
+
+to add all the files to staging area 
+         git add .
+         git commit -m "created new files"
+         add origin url to local git file - git remote add origin https://github.com/Aravindan-07/Site-repo.git
+         git branch -to view branch name  
+         git branch -M main -to change default master branch name to main
+         git push origin main
+------------------------------------------------------------------------------------------------------
+Branch
+------------------------------------------------------------------------------------------------------
+
+
+To view git branches and what branch we are in
+
+         git branch -a
+To switch to new branch  
+          git checkout gitbranch1
+to merge changes from different branch to main branch(you are in main branch)
+          git merge gitbranch1
+------------------------------------------------------------------------------------------------------
+to see difference between two branch 
+       
+         git diff gitbranch1
+
+to create new branch 
+         git branch newbranch1
+
+to push the new branch to GitHub 
+         git push origin newbranch1
+
+usually in prod we do not have access to main branch so we need to create pull request so owner can cee the new changes and add the change to main branch if required.
+
+to pull content from other branch 
+
+         git pull origin main
+</h1>
+</center>
